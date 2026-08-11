@@ -1,6 +1,6 @@
 E-Commerce Sales Analysis Using SQL
 
-#Project Overview
+# Project Overview
 
 This project analyzes e-commerce sales data using MySQL to evaluate
 sales performance, customer behavior, product performance,
@@ -9,7 +9,7 @@ profitability, and business KPIs.
 The project demonstrates practical SQL skills including joins,
 aggregations, subqueries, CTEs, CASE statements, and window functions.
 
-#Business Objectives
+# Business Objectives
 
 - Analyze total revenue and sales performance
 - Identify best-selling products
@@ -23,13 +23,13 @@ aggregations, subqueries, CTEs, CASE statements, and window functions.
 - Analyze order cancellations
 - Segment customers based on spending
 
-#Tools & Technologies
+# Tools & Technologies
 
 - MySQL
 - SQL
 - MySQL Workbench
 
-#Database Structure
+# Database Structure
 
 The database contains four tables:
 
@@ -38,7 +38,7 @@ The database contains four tables:
 - Products
 - Orders
 
-#Data Quality Checks
+# Data Quality Checks
 
 Performed checks for:
 
@@ -48,7 +48,7 @@ Performed checks for:
 - Missing values
 - Duplicate order IDs
 
-#Sales Analysis
+# Sales Analysis
 
 Analyzed:
 
@@ -60,7 +60,7 @@ Analyzed:
 - Revenue by State
 - Revenue by Payment Method
 
-#Product Analysis
+# Product Analysis
 
 Analyzed:
 
@@ -70,7 +70,7 @@ Analyzed:
 - Top 3 products within each category
 - Product profit margins
 
-#Customer Analysis
+# Customer Analysis
 
 Analyzed:
 
@@ -79,7 +79,7 @@ Analyzed:
 - Customers spending above average
 - Customer segmentation
 
-#Profitability Analysis
+# Profitability Analysis
 
 Calculated:
 
@@ -87,7 +87,7 @@ Calculated:
 - Product Profit
 - Profit Margin %
 
-#Advanced SQL Analysis
+# Advanced SQL Analysis
 
 Used:
 
@@ -98,7 +98,7 @@ Used:
 - Subqueries
 - CASE statements
 
-#Business Insights
+# Business Insights
 
 The analysis helps identify:
 
