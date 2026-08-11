@@ -110,7 +110,7 @@ The analysis helps identify:
 - Cancellation patterns
 - Regional sales performance
 
-##Project Files
+# Project Files
 
 - `ecommerce_sales_analysis.sql` — Complete SQL analysis
 - `README.md` — Project documentation
